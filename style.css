@@ -1,0 +1,64 @@
+/*section {
+  margin-top:auto;
+  text-align: center;
+}
+input {
+  width: 240px;
+  height: 66px;
+  font-size: 45px;
+  font-weight: normal;
+}
+button {
+  margin: 5px;
+  padding: 19px;
+  font-size: 21px;
+  font-weight: bold;
+  border-radius: 7px;
+}
+button:hover {
+  box-shadow: 0px 1px 14px grey;
+  border-color: orange;
+}*/
+section {
+  margin-top: 10vh; /* flexible spacing */
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  max-width: 320px; /* limit on big screens */
+  height: 13vh; /* flexible height */
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 buttons per row */
+  gap: 10px;
+  width: 90%;
+  max-width: 320px;
+  margin: auto;
+}
+
+button {
+  padding: 4vw; /* responsive padding */
+  font-size: 4vw;
+  border-radius: 7px;
+}
+
+button:hover {
+  box-shadow: 0px 1px 14px grey;
+  border-color: orange;
+}
+@media (min-width: 768px) {
+  button {
+    font-size: 18px;
+    padding: 15px;
+  }
+
+  input {
+    font-size: 24px;
+    height: 60px;
+  }
+}
