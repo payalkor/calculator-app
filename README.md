@@ -30,15 +30,15 @@ This project performs basic arithmetic operations with a clean and user-friendly
   Open directly in browser
   
 💡 How It Works
-  User clicks buttons to input numbers and operators
-  JavaScript handles calculations using functions
-  Result is displayed in the input field
+  1.User clicks buttons to input numbers and operators
+  2.JavaScript handles calculations using functions
+  3.Result is displayed in the input field
   
 🎯 Future Improvements
-  Add dark mode 🌙
-  Add keyboard support ⌨️
-  Add history of calculations 📜
-  Improve UI with animations ✨
+  1.Add dark mode 🌙
+  2.Add keyboard support ⌨️
+  3.Add history of calculations 📜
+  4.Improve UI with animations ✨
   
 🙌 Author
 Payalkor
